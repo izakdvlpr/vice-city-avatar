@@ -1,0 +1,27 @@
+{
+  "short_name": "Vice Avatar",
+  "name": "Vice City Avatar - Neon Photo Editor",
+  "description": "Create a neon Vice City style avatar from your photo and download it as a PNG.",
+  "icons": [
+    {
+      "src": "vice-city-avatar-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "vice-city-avatar-logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "vice-city-avatar-logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ec4899",
+  "background_color": "#1e3a8a"
+}
